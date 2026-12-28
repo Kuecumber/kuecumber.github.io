@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Mini Smoke Generator - Devan Chen - Portfolio</title>
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="../assets/css/main.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <header id="header" class="header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <img src="../assets/img/logo.png" alt="Devan Chen">
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" aria-label="Menu">
+        <svg width="32" height="32" viewBox="0 0 32 32">
+          <line class="line line1" x1="6" y1="12" x2="26" y2="12"></line>
+          <line class="line line2" x1="6" y1="20" x2="26" y2="20"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="menuOverlay" class="menu-overlay">
+    <nav class="overlay-nav">
+      <a href="../index.html#hero">Home</a>
+      <a href="../index.html#meche-projects">MechE</a>
+      <a href="../index.html#portfolio">CGI</a>
+      <a href="../index.html#footer">Contact</a>
+    </nav>
+  </div>
+
+
+  <main class="main">
+
+    <div class="page-title">
+      <div class="container">
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li class="current">Mini Smoke Generator</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <section class="project-detail section">
+      <div class="container">
+
+        <h1 class="project-detail-title">Mini Smoke Generator</h1>
+        <p class="project-detail-meta">August 2026</p>
+
+        <div class="project-detail-hero">
+          <img src="../assets/img/updates/update_5.jpg" alt="">
+        </div>
+
+        <div class="project-detail-body">
+          <p>
+            I wanted to create a mini smoke generator, something like the TELESIN Fog Machine, for photoshooting purposes. Unfortunately, I quickly realized that making such a machine required a higher budget than expected. Original ideas includedusing a glow plug with a soft copper pipe coiled wrapped around the plug, holes drilled pointing towards the plug, the smoke solution flowing through the pipe and pushed out of those tiny holes. Using a peristaltic pump, I can control the flow rate of the solution, allowing for the control of the amount of smoke generated. Issues quickly arised from the power source. Using such a system required at least 3 18650s. Additionally, I needed a buck converter for my glow plug. AND the heat radiation would melt the casing. I thought about layering PETG, Zirconium Ceramic Fiber, and aluminum foil to reflect and avoid the heat from melting the plastic. But it's clear that this system is far from being compact and simple. Thus, I went with a simpler approach using SPARE PARTS. Using nichrome wire to vaporize the solution absorbed by cotton that's covered with the fiber, similar to a modern vape. Using IRFZ44N mosfet (Ran out of logic level MOSFETS), the gate is controlled by a limit switch that's boosted by a XL6009 module and pulled down. Then, a single 18650 can be used. It's charged by soldering a tp4056 module in parallel with the battery. A xt30 plug is used between the xl6009 and the battery so that there won't be much battery drain when the item is left unused. FYI, the smoke solution is a mixture of distilled water and vegetable glycerin.
+          </p>
+        </div>
+
+        <div class="project-detail-gallery">
+          
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer" data-aos="fade-up">
+    <div class="container">
+      <div class="footer-contact">
+        <p>Let's talk</p>
+        <a href="mailto:chendevan3456@gmail.com">chendevan3456@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/js/main.js"></script>
+
+</body>
+
+</html>
